@@ -8,14 +8,13 @@ package com.mycompany.mavenproject1;
  *
  * @author FREDY
  */
-public class ControladorP {
 import java.util.ArrayList;
 import java.util.List;
 
-public class PacienteController {
+public class ControladorP {
     private List<Paciente> listaPacientes;
 
-    public PacienteController() {
+    public ControladorP() {
         this.listaPacientes = new ArrayList<>();
     }
 
@@ -36,5 +35,4 @@ public class PacienteController {
             System.out.println(p.toString());
         }
     }
-}
 }
